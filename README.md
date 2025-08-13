@@ -2,6 +2,10 @@
 
 人間をMCPツールとして提供するMCPサーバー
 
+<a href="https://glama.ai/mcp/servers/@upamune/human-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@upamune/human-mcp/badge" alt="human-mcp MCP server" />
+</a>
+
 ![demo](.github/assets/demo.gif)
 
 
